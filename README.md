@@ -170,7 +170,7 @@ pip install pandas numpy matplotlib jupyter wget
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/Exploratory-Data-Analysis-EDA-in-Banking-Using-Python.git
+git clone https://github.com/Strik3r10/Exploratory-Data-Analysis-EDA-in-Banking-Using-Python.git
 cd Exploratory-Data-Analysis-EDA-in-Banking-Using-Python
 ```
 
@@ -246,4 +246,5 @@ This project demonstrates advanced EDA techniques for banking data analysis and 
 ## 📄 License & Citation
 The dataset is publicly available from UCI ML Repository. Please cite:
 > [Moro et al., 2014] S. Moro, P. Cortez and P. Rita. A Data-Driven Approach to Predict the Success of Bank Telemarketing. Decision Support Systems, Elsevier, 62:22-31, June 2014.
+
 
